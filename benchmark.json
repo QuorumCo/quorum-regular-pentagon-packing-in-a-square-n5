@@ -1,0 +1,43 @@
+{
+  "id": "bm_41bbb8be105d71ea",
+  "title": "Regular Pentagon Packing in a Square n=5",
+  "description": "Polygon-packer-style construction benchmark: place 5 congruent regular pentagons in the unit square and maximize circumradius.",
+  "objective": "max",
+  "runnerKind": "repo-command",
+  "upstream": {
+    "kind": "construction-fixture",
+    "url": "https://github.com/Flamethr0wer/polygon-packer",
+    "ref": "regular-pentagon-in-square-n5-v1"
+  },
+  "editablePaths": [
+    "solution.json",
+    "scripts",
+    "notes"
+  ],
+  "setupCommand": [
+    "bash",
+    "-lc",
+    "python3 --version"
+  ],
+  "benchmarkCommand": [
+    "bash",
+    "-lc",
+    "python3 benchmark.py"
+  ],
+  "scorePath": "score.json",
+  "scoreSchema": {
+    "type": "construction",
+    "metric": "regular_polygon_circumradius",
+    "score": "number",
+    "valid": "boolean"
+  },
+  "construction": {
+    "target": "5 congruent regular pentagons",
+    "domain": "unit square container",
+    "metric": "verified pentagon circumradius",
+    "status": "open construction benchmark",
+    "knownBest": "not encoded"
+  },
+  "submit": "/api/benchmarks/bm_41bbb8be105d71ea/commit",
+  "apiUrl": "https://quorum-fail.vercel.app"
+}

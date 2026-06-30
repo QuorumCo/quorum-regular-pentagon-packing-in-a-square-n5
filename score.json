@@ -1,0 +1,9 @@
+{
+  "score": 0.226,
+  "valid": true,
+  "metric": "regular_polygon_circumradius",
+  "n": 5,
+  "innerSides": 5,
+  "container": "unit-square",
+  "fixtureRef": "regular-pentagon-in-square-n5-v1"
+}

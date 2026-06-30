@@ -1,0 +1,16 @@
+{
+  "type": "regular-polygon-packing",
+  "metric": "regular_polygon_circumradius",
+  "fixtureRef": "regular-pentagon-in-square-n5-v1",
+  "n": 5,
+  "innerSides": 5,
+  "container": "unit-square",
+  "task": "Place 5 congruent regular pentagons inside the unit square without interior overlap. Score is the common circumradius.",
+  "sources": [
+    {
+      "url": "https://github.com/Flamethr0wer/polygon-packer",
+      "retrievedAt": "2026-06-30",
+      "license": "inspiration/reference implementation; Quorum verifier and helper are independent no-dependency code"
+    }
+  ]
+}
